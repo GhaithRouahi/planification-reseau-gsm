@@ -1,0 +1,4 @@
+N;i;j;R_km;D_km;SIR_dB;SIR_min_dB;SIR_ok;canaux_par_cellule;canaux_min;canaux_max;Abonnes_cellule;Actifs_cellule
+3;1;1;9.04;27.12;8.92;17.00;False;41.33;41;42;4247.20;424.72
+7;2;1;9.04;41.43;15.36;17.00;False;17.71;17;18;4247.20;424.72
+9;3;0;9.04;46.98;17.27;17.00;True;13.78;13;14;4247.20;424.72
