@@ -10,7 +10,8 @@
 | `front_end.py` | Interface graphique Tkinter |
 | `generer_resultats.py` | Génère toutes les figures et `sorties/resultats.json` sans interface |
 | `test_back_end.py` | Tests unitaires |
-| `presentation/build_presentation.js` | Construit la présentation PowerPoint à partir de `sorties/resultats.json` |
+| `presentation/build_presentation.js` | Construit la présentation PowerPoint (rapport à la direction) à partir de `sorties/resultats.json` |
+| `presentation/build_soutenance.js` | Construit la présentation de soutenance (`sorties/Soutenance_Planification_GSM.pptx`) ; les captures de l'interface sont dans `sorties/captures/` |
 | `sorties/` | PNG, CSV d'allocation, `tableau_comparatif.csv`, JSON des résultats, présentation `.pptx` |
 
 ## Installation
